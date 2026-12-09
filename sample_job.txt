@@ -1,0 +1,22 @@
+Backend Software Engineer - Example Corp (Remote, India)
+
+About the role
+Example Corp is hiring a Backend Software Engineer to build and scale the APIs
+behind our logistics platform. You will work with a small team to design,
+develop, test and deploy services used by thousands of customers every day.
+
+Responsibilities
+- Design and build REST APIs in Python (Django or FastAPI).
+- Optimize PostgreSQL queries and improve system performance.
+- Deploy and monitor services on AWS using Docker and CI/CD pipelines.
+- Write unit tests and take part in code reviews.
+- Collaborate with product and frontend teams.
+
+Minimum qualifications
+- 1+ years of professional experience with Python.
+- Experience with SQL databases such as PostgreSQL.
+- Familiarity with AWS and Docker.
+
+Preferred qualifications
+- Experience applying machine learning or LLM tools to real problems.
+- Experience with Git and GitHub Actions.
