@@ -1,6 +1,9 @@
 # cold-mail-generator
-A web application that is used to generated mails for job applications.
-https://cold-mail-generator-gxwtqvxzenb4vrjrvlwmdp.streamlit.app/
+An AI-powered tool that writes personalized cold emails for job applications. Upload your resume, paste a job description (or give a link), and the app checks how well you match the role, picks your most relevant projects, and drafts a short, professional email.
+
+Built with LangChain, Google Gemini, ChromaDB and Streamlit.
+
+App Link : https://cold-mail-generator-gxwtqvxzenb4vrjrvlwmdp.streamlit.app/
 
 ## Requirements
 Python 3.11 or 3.12
